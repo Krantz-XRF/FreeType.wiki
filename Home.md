@@ -4,8 +4,6 @@ Welcome to the FreeType wiki!
 
 Things here are in progress, but you can get some useful information to get started. You can get a working example [at the end](#example) or [in `app/Main.hs`](https://github.com/Krantz-XRF/FreeType/blob/master/app/Main.hs).
 
-For details, see the [Haddock documentation](index.html).
-
 Some important API are listed as follows:
 
 ## Library
